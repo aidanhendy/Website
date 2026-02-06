@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aidan Website</title>
+
+<link rel="icon" type="image/png" href="favicon.png">
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/ffaea627bd.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<header>
+    <div id="brand">Aidan Henderson</div>
+</header>
+
+<nav id="navbar">
+    <a href="#about">About</a>
+    <a href="#lab">Homelab</a>
+    <a href="#projects">Projects</a>
+    <a href="#youtube">YouTube</a>
+    <a href="#github">GitHub</a>
+</nav>
+
+<section id="about" class="fade-in">
+    <div class="inner">
+        <div id="image">
+            <img src="IMG_2103.JPG" alt="Aidan" class="bordered">
+        </div>
+        <div id="bio">
+            <h2>About Me</h2>
+            <p>
+            I'm Aidan, a college student focused on Linux, self-hosting, and homelabbing. Over the past few months I’ve built a Raspberry Pi 5 server running multiple Docker containers, converted a 2014 MacBook Air into a Linux Mint + i3 daily driver, and installed postmarketOS on a jailbroken 2013 Surface RT.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="lab" class="fade-in">
+    <h2>Homelab Architecture</h2>
+    <div class="media-container">
+        <img src="LCD.png" class="diagram bordered">
+    </div>
+</section>
+
+<section id="projects" class="fade-in">
+    <h2>Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Raspberry Pi Server</h3>
+            <p>Self-hosted services and Docker containers running over WiFi.</p>
+        </div>
+
+        <div class="card">
+            <h3>Linux MacBook Air</h3>
+            <p>2014 MacBook converted into a Mint + i3 daily driver.</p>
+        </div>
+
+        <div class="card">
+            <h3>Surface RT</h3>
+            <p>Running postmarketOS for experimentation and SSH access.</p>
+        </div>
+    </div>
+</section>
+
+<section id="youtube" class="fade-in">
+    <h2>YouTube</h2>
+
+    <p class="section-desc">
+        I create gaming videos and video essays.
+    </p>
+
+    <div class="yt-row">
+        <iframe src="https://www.youtube.com/embed/lRl3xJI3JNo?start=148" allowfullscreen class="bordered"></iframe>
+    </div>
+
+    <div class="btn-under">
+        <a class="btn youtube-btn" href="https://www.youtube.com/@aidanhendy" target="_blank">
+            <i class="fa-brands fa-youtube"></i>
+            View Channel
+        </a>
+    </div>
+</section>
+
+<section id="github" class="fade-in">
+    <h2>GitHub</h2>
+
+    <p class="section-desc">
+        Code, configs, and experiments from my Linux setups, homelab builds, and personal projects.
+    </p>
+
+    <div class="gh-row">
+        <img src="GSS.png" class="gh-img bordered">
+    </div>
+
+    <div class="btn-under">
+        <a class="btn github-btn" href="https://github.com/aidanhendy" target="_blank">
+            <i class="fa-brands fa-github"></i>
+            View My Projects
+        </a>
+    </div>
+</section>
+
+<button id="topBtn"><i class="fa-solid fa-arrow-up"></i></button>
+
+<footer>
+    <div>© 2026 Aidan Hendy</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
